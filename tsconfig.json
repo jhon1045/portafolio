@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOMIterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* ================================================= */
+    /* === CAMBIOS CLAVE: ALIAS DE RUTA PARA @components === */
+    /* Establece la base para la resolución de rutas */
+    "baseUrl": ".", 
+    
+    /* Mapea el alias: @components/* ahora apunta a src/components/* */
+    "paths": {
+      "@components/*": ["src/components/*"]
+    },
+    /* ================================================= */
+    
+    // Configuración para el bundler (Vite)
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    // Reglas de tipo y código
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  // Incluye todos los archivos TS/TSX en la carpeta src
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "src/**/*.tsx"],
+  // Referencias a configuraciones específicas de Node.js (si las tienes)
+  "references": [{ "path": "./tsconfig.node.json" }]
+}

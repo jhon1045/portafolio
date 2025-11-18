@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 15% 98%;
+    --foreground: 220 25% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 15%;
+    --primary: 219 85% 56%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 219 70% 45%;
+    --secondary-foreground: 0 0% 100%;
+    --tertiary: 220 15% 95%;
+    --tertiary-foreground: 220 25% 15%;
+    --neutral: 220 15% 10%;
+    --neutral-foreground: 0 0% 100%;
+    --muted: 220 15% 95%;
+    --muted-foreground: 220 5% 40%;
+    --accent: 192 75% 40%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 160 60% 40%;
+    --warning: 35 80% 45%;
+    --border: 220 10% 85%;
+    --input: 220 10% 85%;
+    --ring: 219 85% 56%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 220 15% 10%;
+    --foreground: 0 0% 100%;
+    --card: 220 15% 8%;
+    --card-foreground: 0 0% 100%;
+    --popover: 220 15% 8%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 219 85% 56%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 219 70% 45%;
+    --secondary-foreground: 0 0% 100%;
+    --tertiary: 220 15% 15%;
+    --tertiary-foreground: 0 0% 100%;
+    --neutral: 220 15% 10%;
+    --neutral-foreground: 0 0% 100%;
+    --muted: 220 10% 15%;
+    --muted-foreground: 220 8% 75%;
+    --accent: 192 75% 40%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 160 60% 40%;
+    --warning: 35 80% 45%;
+    --border: 220 5% 25%;
+    --input: 220 5% 25%;
+    --ring: 219 85% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  html {
+    @apply bg-background text-foreground;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optimización para animaciones parallax */
+.will-change-transform {
+  will-change: transform;
+}
+
+/* Suavizado de animaciones */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mejora de rendimiento para elementos animados */
+[data-parallax] {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}

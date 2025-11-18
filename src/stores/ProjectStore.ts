@@ -1,0 +1,131 @@
+import { create } from 'zustand';
+import proyecto1 from '../proyectos/Captura de pantalla 2025-11-13 124543.png';
+import proyecto2 from '../proyectos/Captura de pantalla 2025-11-13 124819.png';
+import proyecto3 from '../proyectos/Captura de pantalla 2025-11-13 124957.png';
+import proyecto4 from '../proyectos/Captura de pantalla 2025-11-13 125120.png';
+import proyecto5 from '../proyectos/Captura de pantalla 2025-11-13 125218.png';
+import proyecto6 from '../proyectos/Captura de pantalla 2025-11-13 125322.png';
+
+export interface Project {
+  id: string;
+  title: string;
+  description: string;
+  fullDescription: string;
+  image: string;
+  imageAlt: string;
+  tags: string[];
+  tools: string[];
+  challenges: string;
+  results: string;
+}
+
+interface ProjectStore {
+  projects: Project[];
+}
+
+export const useProjectStore = create<ProjectStore>(() => ({
+  projects: [
+    {
+      id: '1',
+      title: 'Plataforma de Streaming de Video (Netflix Clone)',
+      description:
+        'Desarrollé una plataforma de streaming de video similar a Netflix, con interfaz de usuario dinámica, gestión de contenido y autenticación de usuarios.',
+      fullDescription:
+        'Desarrollé una plataforma de streaming de video que emula la experiencia de usuario de servicios como Netflix. Incluye una interfaz interactiva para la exploración de contenido (películas, series), detalles específicos de cada título, y un sistema de autenticación de usuarios para acceso personalizado. El diseño es responsive para adaptarse a diferentes dispositivos.',
+      image: proyecto1,
+      imageAlt: 'developer workspace',
+      tags: ['React', 'Node.js', 'MongoDB'],
+      tools: ['React', 'Node.js', 'Express', 'MongoDB', 'TailwindCSS', 'JWT'],
+      challenges:
+        'El principal desafío fue gestionar el flujo de datos para cargar contenido de manera eficiente y mantener una interfaz fluida, incluso con múltiples elementos visuales. Implementé un sistema de rutas dinámicas y componentes de React optimizados para el renderizado.',
+      results:
+        'Creación de una experiencia de usuario inmersiva y familiar. Demostración de habilidades en el desarrollo de aplicaciones de gran escala y manejo de datos complejos, con un enfoque en el rendimiento y la usabilidad.',
+      projectUrl: 'https://luxury-conkies-35e64a.netlify.app/',
+    },
+    {
+      id: '2',
+      title: 'Plataforma de Menú Interactivo y E-commerce de Comida',
+      description:
+        "Desarrollé un sistema de menú dinámico para restaurantes, que permite a los usuarios filtrar productos por tipo y rango de precio en tiempo real, mejorando la experiencia de compra.",
+      fullDescription:
+        'Plataforma interactiva diseñada para la visualización y gestión del menú de un restaurante. Permite a los usuarios navegar por los productos (hamburguesas, pizzas, ensaladas, etc.) y aplicar múltiples filtros de manera simultánea (por categoría y por precio). La interfaz prioriza la usabilidad y la velocidad de carga del contenido visual.',
+      image: proyecto2,
+      imageAlt: 'software architecture diagram',
+      tags: ['Docker', 'Kubernetes', 'AWS', 'PostgreSQL', 'Redis', 'RabbitMQ'],
+      tools: ['React', 'TailwindCSS', 'JWT'],
+      challenges:
+        'El principal desafío fue optimizar el manejo de estados en el Front-End para asegurar que los filtros se aplicaran de manera instantánea y que la cuadrícula del menú se renderizara sin lags, manteniendo la coherencia de los datos.',
+      results:
+        'Creación de una experiencia de navegación superior al menú estático. El sistema es totalmente modular, permitiendo al administrador agregar o modificar filtros y categorías sin necesidad de modificar el código fuente',
+        projectUrl: 'https://hamburguesa11.netlify.app/',
+    },
+    {
+      id: '3',
+      title: 'Plataforma de Gestión de Enlaces Dinámicos',
+      description:
+        "Desarrollé una biblioteca de enlaces visualmente atractiva, permitiendo la organización y navegación rápida de recursos web y redes sociales a través de un dashboard centralizado.",
+      fullDescription:
+        'Plataforma diseñada para la gestión y visualización de una gran colección de enlaces y recursos web. Los enlaces se presentan en una interfaz de cuadrícula dinámica, utilizando tarjetas personalizadas y un diseño moderno. La arquitectura permite al administrador añadir, categorizar y modificar los enlaces a través de un sistema de administración interno.',
+      image: proyecto3,
+      imageAlt: 'project interface preview',
+      tags: ['React', 'TailwindCSS', 'Accesibilidad'],
+      tools: ['React', 'TailwindCSS', 'Framer Motion', 'React Hook Form'],
+      challenges:
+        'El principal desafío fue construir un sistema de grid que manejara la adaptabilidad a diferentes resoluciones (responsividad) sin usar demasiadas consultas de medios (media queries), centrándose en las clases utilitarias de Tailwind para una composición fluida.',
+      results:
+        'Creación de un recurso central y visualmente atractivo para la organización de datos. Demostración de habilidades en la creación de componentes reutilizables y el manejo de grandes conjuntos de datos de configuración (URLs, iconos, metadata).',
+        projectUrl: 'https://diccionario122.netlify.app/',
+    },
+    {
+      id: '4',
+      title: 'Implementación de Gráficos 3D Interactivos',
+      description:
+        "Proyecto enfocado en el renderizado de gráficos 3D en tiempo real en la web, utilizando Three.js para crear animaciones y geometrías complejas.",
+      fullDescription:
+        'Demostración técnica de la implementación de gráficos tridimensionales en un entorno web. El proyecto se centra en la creación, renderizado y animación de una geometría básica (cubo) en el lienzo (canvas) del navegador, utilizando la librería Three.js sobre WebGL para un rendimiento óptimo.',
+      image: proyecto4,
+      imageAlt: 'developer tools collection',
+      tags: ['Three.js', 'JavaScript', 'vite'],
+      tools: ["Three.js", "HTML5", "vite", "JavaScript"],
+      challenges:
+        'El principal desafío fue entender y configurar el pipeline de renderizado 3D (cámara, escena y renderer). Además, optimizar el bucle de animación para asegurar que la rotación fuera consistente y no sobrecargara los recursos del navegador.',
+      results:
+        'Creación exitosa de una visualización 3D ligera y en tiempo real. Demostración de habilidades en la programación de gráficos avanzados, lo que diferencia el perfil de un desarrollador Front-End de alto nivel.',
+        projectUrl: 'https://cubo1234.netlify.app/',
+    },
+    {
+      id: '5',
+      title: 'Explorador de Catálogo de Películas (Integración API)',
+      description:
+        "Aplicación Front-End desarrollada para consultar y visualizar catálogos de películas en tiempo real, demostrando la integración eficiente con APIs de terceros y el manejo de datos asíncronos.",
+      fullDescription:
+        'Proyecto enfocado en la interacción con servicios web externos. Consiste en una aplicación front-end que se conecta a una API de películas (ej. TMDb) para obtener y renderizar una colección de posters y metadatos en una interfaz de usuario limpia y organizada.',
+      image: proyecto5,
+      imageAlt: 'e-commerce platform interface',
+      tags: ['React', 'vite', 'Firebase'],
+      tools: ['React', 'CSS', 'API REST', 'Firebase', 'Firestore', 'Axios'],
+      challenges:
+        'El principal desafío fue gestionar correctamente la latencia de las llamadas a la API y optimizar la carga de múltiples imágenes (posters) para garantizar que la interfaz se sintiera rápida y responsiva al usuario final.',
+      results:
+        'Demostración de una habilidad crítica: la integración fluida de servicios externos y el manejo eficiente de datos asíncronos, que son esenciales para cualquier aplicación Full-Stack moderna',
+        projectUrl: 'https://peliculas67.netlify.app/',
+    },
+    {
+      id: '6',
+      title: 'Aplicación de Gestión de Tareas',
+      description:
+        "Desarrollé una aplicación Full-Stack de gestión de tareas que implementa las cuatro operaciones CRUD (Crear, Leer, Actualizar, Eliminar), demostrando un manejo robusto del estado en React.",
+      fullDescription:
+        'Aplicación fundamental diseñada para demostrar el dominio del patrón CRUD, esencial en el desarrollo de software. Permite a los usuarios crear nuevas tareas, listarlas, modificar su contenido y eliminarlas permanentemente. El proyecto se centra en la lógica de negocio y la interacción directa con la capa de datos.',
+      image: proyecto6,
+      imageAlt: 'analytics dashboard',
+      tags: ['React', 'TailwinCSS', 'vite'],
+      tools: ['React', 'TailwinCSS', 'vite', 'React Hooks'],
+      challenges:
+        'El principal desafío fue construir la lógica de la función "Editar", asegurando que solo el elemento seleccionado pasara a modo de edición, sin afectar el rendimiento de la lista completa de tareas. Esto requirió un manejo preciso del state por cada componente',
+      results:
+        'Demostración de dominio de los fundamentos de React y la arquitectura de aplicaciones web. Este proyecto sirve como plantilla base para cualquier desarrollo futuro que requiera gestión de datos.',
+        projectUrl: 'https://lista-tareas1234.netlify.app/',
+    },
+  ],
+}));
