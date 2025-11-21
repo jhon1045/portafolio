@@ -1,7 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import cvFile from '/hojavida.pdf';
 import { DownloadIcon } from 'lucide-react';
 // El componente Button de Shadcn/UI ya no es necesario para el link
 // import { Button } from '@/components/ui/button'; 
@@ -133,8 +132,8 @@ export default function ResumeSection() {
         <div className="text-center">
           {/* CAMBIO CLAVE: Se usa <a> con estilos de botón para descarga directa. */}
           <a
-            href="/cv-jhon.pdf" // Ruta al archivo en la carpeta public
-            download="cv-jhon.pdf" // Nombre del archivo al descargarse
+            href="/Hoja-Vida.pdf" // Ruta al archivo en la carpeta public
+            download="Hoja-Vida.pdf" // Nombre del archivo al descargarse
             // Clases de Tailwind para replicar la apariencia de Button size="lg"
             className="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-colors h-12 px-6 py-6 
                        bg-primary text-primary-foreground hover:bg-primary/90 text-base px-8"
