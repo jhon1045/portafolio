@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import ProjectCard from './ProjectCard';
-import { useProjectStore } from '../stores/projectStore';
+import { useProjectStore } from '../stores/ProjectStore';
 
 gsap.registerPlugin(ScrollTrigger);
 

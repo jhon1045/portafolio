@@ -133,13 +133,13 @@ export default function AboutSection() {
             </p>
             <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
               <div className="px-4 py-2 bg-primary/10 text-primary rounded-lg text-sm font-medium">
-                💼 +1 años de experiencia
+                💼 1 año de soporte técnico
               </div>
               <div className="px-4 py-2 bg-primary/10 text-primary rounded-lg text-sm font-medium">
-                🚀 +20 proyectos completados
+                💻 6 meses de desarrollo full stack
               </div>
               <div className="px-4 py-2 bg-primary/10 text-primary rounded-lg text-sm font-medium">
-                ⭐ Enfoque en calidad
+                🚀 7 proyectos publicados
               </div>
             </div>
           </div>
