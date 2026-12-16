@@ -7,6 +7,7 @@ import proyecto5 from '../proyectos/Captura de pantalla 2025-11-13 125218.png';
 import proyecto6 from '../proyectos/Captura de pantalla 2025-11-13 125322.png';
 import proyectoMym from '../proyectos/mym-app.png';
 import proyectoParqueadero from '../proyectos/parqueadero-login.png';
+import proyectoApiTickets from '../proyectos/api-tickets.png';
 
 export interface Project {
   id: string;
@@ -165,6 +166,24 @@ export const useProjectStore = create<ProjectStore>(() => ({
       results:
         'Sistema completo funcionando con registro de entrada y salida, tablero de celdas, pagos y usuarios con acceso por sesión, entregado como proyecto de grado.',
       repoUrl: 'https://github.com/jhon1045/sistema-parqueadero',
+    },
+    {
+      id: '9',
+      title: 'API REST de Tickets de Soporte (Spring Boot)',
+      description:
+        'API REST en Spring Boot para gestionar tickets de soporte técnico, con CRUD completo sobre MySQL, validación de datos, estados y prioridades tipados y códigos HTTP correctos. Desplegada en Render con Docker.',
+      fullDescription:
+        'API REST construida con Spring Boot y JPA/Hibernate para administrar tickets de soporte técnico. Expone el CRUD completo (listar, consultar, crear, actualizar y eliminar) sobre MySQL, con un perfil H2 para correr la demo sin base de datos externa. Los datos de entrada se validan con DTOs y bean validation, el estado y la prioridad son enums (OPEN, IN_PROGRESS, CLOSED y HIGH, MEDIUM, LOW) y cada operación responde con el código HTTP que corresponde. El proyecto se empaqueta con Docker y está desplegado en Render; la demo pública es de solo lectura a propósito, así que las escrituras responden 403.',
+      image: proyectoApiTickets,
+      imageAlt: 'Respuesta JSON de la API de tickets en vivo',
+      tags: ['Spring Boot', 'Java', 'MySQL'],
+      tools: ['Spring Boot', 'Java', 'JPA / Hibernate', 'MySQL', 'H2', 'Bean Validation', 'Docker', 'Render'],
+      challenges:
+        'El reto fue separar lo que entra de lo que se guarda: los DTOs validan el cuerpo de cada petición antes de tocar la base de datos, y las respuestas usan el código HTTP correcto en cada caso (201 al crear, 404 cuando el ticket no existe, 400 cuando la validación falla). También hubo que dejar la demo pública en solo lectura para que cualquiera pueda verla sin poder modificar los datos.',
+      results:
+        'API funcionando en producción: /api/tickets devuelve los tickets de ejemplo y /health responde UP. El CRUD completo con persistencia en MySQL se corre en local.',
+      projectUrl: 'https://api-tickets-soporte.onrender.com/api/tickets',
+      repoUrl: 'https://github.com/jhon1045/api-tickets-soporte',
     },
   ],
 }));
