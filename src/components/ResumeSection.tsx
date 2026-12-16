@@ -8,7 +8,15 @@ import { Card, CardContent } from '@/components/ui/card';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const milestones = [
+type Milestone = {
+  year: string;
+  title: string;
+  company: string;
+  description: string;
+  stack?: string[];
+};
+
+const milestones: Milestone[] = [
   {
     year: '2010 - 2016',
     title: 'Bachiller Académico', // Corregido por Bachiller Académico
@@ -36,6 +44,7 @@ const milestones = [
     company: 'Concept BPO',
     description:
       'Desarrollé el panel administrativo de una aplicación de facturación de 5 módulos (facturas, clientes, campañas, conceptos y unidades de cobro) en PHP con PDO, AJAX y MySQL. Implementé autenticación con sesiones y control de acceso por roles, y refactoricé interfaces para mejorar el rendimiento de los módulos entregados.',
+    stack: ['PHP', 'Laravel', 'MySQL', 'JavaScript', 'jQuery', 'React'],
   },
 ];
 
@@ -122,6 +131,18 @@ export default function ResumeSection() {
                     <p className="text-xs lg:text-sm xl:text-base text-muted-foreground leading-relaxed">
                       {milestone.description}
                     </p>
+                    {milestone.stack && (
+                      <div className="flex flex-wrap gap-2 mt-3 lg:mt-4">
+                        {milestone.stack.map((tech) => (
+                          <span
+                            key={tech}
+                            className="px-2.5 py-1 lg:px-3 lg:py-1 rounded-full bg-primary/10 text-primary text-xs lg:text-sm font-medium"
+                          >
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </div>
               </CardContent>
