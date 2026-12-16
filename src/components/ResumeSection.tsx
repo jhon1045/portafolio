@@ -46,6 +46,13 @@ const milestones: Milestone[] = [
       'Desarrollé el panel administrativo de una aplicación de facturación de 5 módulos (facturas, clientes, campañas, conceptos y unidades de cobro) en PHP con PDO, AJAX y MySQL. Implementé autenticación con sesiones y control de acceso por roles, y refactoricé interfaces para mejorar el rendimiento de los módulos entregados.',
     stack: ['PHP', 'Laravel', 'MySQL', 'JavaScript', 'jQuery', 'React'],
   },
+  {
+    year: 'DIC 2025 - DIC 2026',
+    title: 'Soporte técnico (Operations Customer Expert 1)',
+    company: 'Teleperformance',
+    description:
+      'Atendí clientes de España en servicios de router, decodificador y datos móviles, con diagnóstico de fallas en redes ADSL, FTTH y FTTR. Diagnostiqué y resolví fallas en equipos CPE, ONT y STB, direccionamiento IP y cableado estructurado (RJ45, RJ11). Gestioné tickets e incidencias hasta el cierre, con resolución en primera línea, documentación de casos y cumplimiento de KPIs.',
+  },
 ];
 
 export default function ResumeSection() {
