@@ -123,8 +123,8 @@ export default function ResumeSection() {
             <Card key={index} className="bg-background text-foreground border-border">
               <CardContent className="p-5 md:p-6 lg:p-7 xl:p-8">
                 <div className="flex flex-col md:flex-row md:items-start gap-3 lg:gap-4 xl:gap-5">
-                  <div className="md:w-40 lg:w-44 xl:w-48 flex-shrink-0">
-                    <span className="inline-block px-3 py-1.5 lg:px-4 lg:py-2 xl:px-5 xl:py-2 bg-primary text-primary-foreground rounded-full text-xs lg:text-sm xl:text-base font-semibold">
+                  <div className="md:min-w-40 lg:min-w-44 xl:min-w-48 flex-shrink-0">
+                    <span className="inline-block whitespace-nowrap px-3 py-1.5 lg:px-4 lg:py-2 xl:px-5 xl:py-2 bg-primary text-primary-foreground rounded-full text-xs lg:text-sm xl:text-base font-semibold">
                       {milestone.year}
                     </span>
                   </div>
