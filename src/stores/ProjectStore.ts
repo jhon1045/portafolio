@@ -6,6 +6,7 @@ import proyecto4 from '../proyectos/Captura de pantalla 2025-11-13 125120.png';
 import proyecto5 from '../proyectos/Captura de pantalla 2025-11-13 125218.png';
 import proyecto6 from '../proyectos/Captura de pantalla 2025-11-13 125322.png';
 import proyectoMym from '../proyectos/mym-app.png';
+import proyectoParqueadero from '../proyectos/parqueadero-login.png';
 
 export interface Project {
   id: string;
@@ -147,6 +148,23 @@ export const useProjectStore = create<ProjectStore>(() => ({
       results:
         'Demostración de dominio de los fundamentos de React y la arquitectura de aplicaciones web. Este proyecto sirve como plantilla base para cualquier desarrollo futuro que requiera gestión de datos.',
         projectUrl: 'https://lista-tareas1234.netlify.app/',
+    },
+    {
+      id: '8',
+      title: 'Sistema de Gestión de Parqueadero',
+      description:
+        'Aplicación web para administrar un parqueadero: registro de entrada y salida de vehículos con asignación de celda, control de celdas disponibles, gestión de pagos y administración de usuarios con inicio de sesión.',
+      fullDescription:
+        'Proyecto de grado de la Tecnología en Desarrollo de Software (IU Digital, 2025). El sistema registra la entrada y la salida de vehículos asignando una celda disponible, permite validar y liberar celdas desde un tablero, gestiona los pagos y administra los usuarios con inicio y cierre de sesión. La conexión a la base de datos se hace con PHP y PDO usando consultas preparadas sobre MySQL.',
+      image: proyectoParqueadero,
+      imageAlt: 'Pantalla de inicio de sesión del sistema de parqueadero',
+      tags: ['PHP', 'MySQL', 'JavaScript'],
+      tools: ['PHP (PDO)', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'Bootstrap 5'],
+      challenges:
+        'El reto principal fue que una celda nunca quedara asignada a dos vehículos: la entrada valida si la celda está libre antes de guardar el movimiento y la libera al registrar la salida. También hubo que separar las pantallas de cada operación (entrada y salida, celdas, pagos, usuarios) para que el sistema se pudiera mantener archivo por archivo.',
+      results:
+        'Sistema completo funcionando con registro de entrada y salida, tablero de celdas, pagos y usuarios con acceso por sesión, entregado como proyecto de grado.',
+      repoUrl: 'https://github.com/jhon1045/sistema-parqueadero',
     },
   ],
 }));
