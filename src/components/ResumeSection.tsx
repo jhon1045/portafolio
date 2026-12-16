@@ -32,10 +32,10 @@ const milestones = [
   },
   {
     year: 'ENE - JUL - 2025',
-    title: 'Desarrollador Técnico IT',
+    title: 'Desarrollador Full Stack (práctica profesional)',
     company: 'Concept BPO',
     description:
-      'Implementación y mantenimiento de soluciones web a la medida para optimización de procesos internos. Participación activa en el ciclo de desarrollo Full-Stack (Front-End y Back-End), asegurando la operatividad y rendimiento de las aplicaciones.',
+      'Desarrollé el panel administrativo de una aplicación de facturación de 5 módulos (facturas, clientes, campañas, conceptos y unidades de cobro) en PHP con PDO, AJAX y MySQL. Implementé autenticación con sesiones y control de acceso por roles, y refactoricé interfaces para mejorar el rendimiento de los módulos entregados.',
   },
 ];
 
