@@ -3,7 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { ArrowLeftIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { useProjectStore } from '../stores/projectStore';
+import { useProjectStore } from '../stores/ProjectStore';
 
 export default function ProjectDetail() {
   const { id } = useParams<{ id: string }>();
@@ -110,13 +110,22 @@ export default function ProjectDetail() {
             >
               Ver más proyectos
             </Button>
+            {project.repoUrl && (
+              <Button
+                onClick={() => window.open(project.repoUrl, '_blank')}
+                variant="outline"
+                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground h-9 lg:h-10 xl:h-11 text-sm lg:text-base px-6 lg:px-7 xl:px-8 w-full sm:w-auto"
+              >
+                Ver Código
+              </Button>
+            )}
             {project.projectUrl && (
               <Button
                 onClick={() => window.open(project.projectUrl, '_blank')}
                 variant="outline"
                 className="border-primary text-primary hover:bg-primary hover:text-primary-foreground h-9 lg:h-10 xl:h-11 text-sm lg:text-base px-6 lg:px-7 xl:px-8 w-full sm:w-auto"
               >
-                Ver Proyecto
+                Ver Demo
               </Button>
             )}
           </div>
