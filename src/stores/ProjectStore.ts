@@ -5,6 +5,7 @@ import proyecto3 from '../proyectos/Captura de pantalla 2025-11-13 124957.png';
 import proyecto4 from '../proyectos/Captura de pantalla 2025-11-13 125120.png';
 import proyecto5 from '../proyectos/Captura de pantalla 2025-11-13 125218.png';
 import proyecto6 from '../proyectos/Captura de pantalla 2025-11-13 125322.png';
+import proyectoMym from '../proyectos/mym-app.png';
 
 export interface Project {
   id: string;
@@ -17,6 +18,8 @@ export interface Project {
   tools: string[];
   challenges: string;
   results: string;
+  projectUrl?: string;
+  repoUrl?: string;
 }
 
 interface ProjectStore {
@@ -25,6 +28,24 @@ interface ProjectStore {
 
 export const useProjectStore = create<ProjectStore>(() => ({
   projects: [
+    {
+      id: '7',
+      title: 'MyM - Acompañamiento Infantil',
+      description:
+        'Aplicación web para niños con un programa de 6 semanas y 18 ejercicios guiados de respiración, control postural, movimiento y concentración, con temporizador, insignias, historial de progreso y 8 mini juegos de atención y memoria.',
+      fullDescription:
+        'MyM es una aplicación web pensada para acompañar a niños en un programa de 6 semanas. Cada sesión guía al niño por un ejercicio con temporizador y explicación paso a paso, y al terminarlo gana insignias y ve su avance en un historial. El programa cubre 18 ejercicios de respiración, control postural, movimiento y concentración, más 8 mini juegos de atención y memoria. El progreso de cada niño se guarda en una API propia (Node.js + Express + Mongoose sobre MongoDB Atlas), así que se conserva al recargar o cambiar de dispositivo. El acceso es con el nombre del niño, sin contraseña, y las cuentas de adulto usan Firebase Auth con Google o Facebook.',
+      image: proyectoMym,
+      imageAlt: 'Pantalla de inicio de la aplicación MyM',
+      tags: ['React', 'Node.js', 'MongoDB'],
+      tools: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'Mongoose', 'MongoDB Atlas', 'Firebase Auth'],
+      challenges:
+        'El reto principal fue que el avance del niño no se perdiera: cada ejercicio completado se envía a la API y se recupera al volver a entrar, con estados de carga y error para que la sesión no se rompa si el servidor tarda. También hubo que ajustar la duración y el lenguaje de cada ejercicio para que un niño lo entienda solo.',
+      results:
+        'Programa completo de 6 semanas con 18 ejercicios y 8 mini juegos funcionando en producción, con insignias, historial y progreso persistente por niño.',
+      projectUrl: 'https://actividad-m-m.vercel.app/',
+      repoUrl: 'https://github.com/jhon1045/Actividad-M-M',
+    },
     {
       id: '1',
       title: 'Plataforma de Streaming de Video (Netflix Clone)',
@@ -51,7 +72,7 @@ export const useProjectStore = create<ProjectStore>(() => ({
         'Plataforma interactiva diseñada para la visualización y gestión del menú de un restaurante. Permite a los usuarios navegar por los productos (hamburguesas, pizzas, ensaladas, etc.) y aplicar múltiples filtros de manera simultánea (por categoría y por precio). La interfaz prioriza la usabilidad y la velocidad de carga del contenido visual.',
       image: proyecto2,
       imageAlt: 'software architecture diagram',
-      tags: ['Docker', 'Kubernetes', 'AWS', 'PostgreSQL', 'Redis', 'RabbitMQ'],
+      tags: ['React', 'TailwindCSS', 'JavaScript'],
       tools: ['React', 'TailwindCSS', 'JWT'],
       challenges:
         'El principal desafío fue optimizar el manejo de estados en el Front-End para asegurar que los filtros se aplicaran de manera instantánea y que la cuadrícula del menú se renderizara sin lags, manteniendo la coherencia de los datos.',
