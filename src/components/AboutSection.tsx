@@ -139,7 +139,7 @@ export default function AboutSection() {
                 💻 6 meses de desarrollo full stack
               </div>
               <div className="px-4 py-2 bg-primary/10 text-primary rounded-lg text-sm font-medium">
-                🚀 9 proyectos publicados
+                🚀 10 proyectos publicados
               </div>
             </div>
           </div>
