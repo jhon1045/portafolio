@@ -8,6 +8,7 @@ import proyecto6 from '../proyectos/Captura de pantalla 2025-11-13 125322.png';
 import proyectoMym from '../proyectos/mym-app.png';
 import proyectoParqueadero from '../proyectos/parqueadero-login.png';
 import proyectoApiTickets from '../proyectos/api-tickets.png';
+import proyectoChoco4rt from '../proyectos/choco4rt.png';
 
 export interface Project {
   id: string;
@@ -184,6 +185,24 @@ export const useProjectStore = create<ProjectStore>(() => ({
         'API funcionando en producción: /api/tickets devuelve los tickets de ejemplo y /health responde UP. El CRUD completo con persistencia en MySQL se corre en local.',
       projectUrl: 'https://api-tickets-soporte.onrender.com/api/tickets',
       repoUrl: 'https://github.com/jhon1045/api-tickets-soporte',
+    },
+    {
+      id: '10',
+      title: 'Choco4rt - Tienda en Línea y Panel de Administración',
+      description:
+        'Tienda en línea y panel de administración para una chocolatería artesanal: catálogo y carrito reales, checkout con cálculo de envío, pedidos y clientes guardados en base de datos, y un panel para ver indicadores, gestionar pedidos, precios e inventario y crear productos.',
+      fullDescription:
+        'Choco4rt es una tienda en línea con su propio panel de administración, hecha para una chocolatería artesanal de Sabaneta. El backend es una API en Java 21 con Spring Boot que guarda productos, clientes y pedidos en PostgreSQL (Neon); el frontend está en React con TypeScript y Tailwind CSS, y todo corre desplegado en Render. En la tienda el cliente navega el catálogo por categorías, busca, arma el carrito y completa el pedido con el cálculo de envío incluido. En el panel, con inicio de sesión, se ven los indicadores del día (pedidos y ventas), se gestionan los pedidos, se cambian precios y stock y se crean productos nuevos con su foto, que aparecen de una vez en el catálogo. La pasarela de pagos está en modo de prueba, así que no cobra dinero real, y la factura que genera no tiene validez fiscal.',
+      image: proyectoChoco4rt,
+      imageAlt: 'Portada de la tienda Choco4rt',
+      tags: ['Spring Boot', 'React', 'PostgreSQL'],
+      tools: ['Java 21', 'Spring Boot', 'React', 'TypeScript', 'Tailwind CSS', 'PostgreSQL (Neon)', 'Render'],
+      challenges:
+        'El reto fue que la tienda y el panel trabajaran sobre los mismos datos: un producto creado en el panel tenía que aparecer en el catálogo con su precio y su stock, y la alerta de stock bajo solo debía mirar los productos publicados. También hubo que ajustar el carrito para que el total incluyera el envío y el pedido quedara guardado con los datos del cliente.',
+      results:
+        'Tienda y panel funcionando en producción sobre PostgreSQL: el catálogo sale de la base de datos, los pedidos quedan guardados con su cliente y desde el panel se administra el negocio sin tocar código. Los pagos siguen en modo de prueba: no cobran dinero real y la factura no tiene validez fiscal.',
+      projectUrl: 'https://choco4rt-web.onrender.com',
+      repoUrl: 'https://github.com/jhon1045/choco4rt',
     },
   ],
 }));
